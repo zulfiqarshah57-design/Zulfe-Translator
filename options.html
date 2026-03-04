@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zulfi Translator - Options</title>
+    <link rel="stylesheet" href="popup.css">
+    <style>
+        body {
+            width: 500px;
+            height: auto;
+            padding: 40px;
+        }
+
+        .option-section {
+            margin-bottom: 30px;
+            background: var(--glass-bg);
+            padding: 20px;
+            border-radius: 12px;
+            border: 1px solid var(--glass-border);
+        }
+
+        label {
+            display: block;
+            margin-bottom: 10px;
+            color: var(--gold);
+            font-weight: 600;
+        }
+
+        select,
+        input {
+            background: #0f172a;
+            border: 1px solid var(--gold);
+            color: white;
+            padding: 10px;
+            border-radius: 8px;
+            width: 100%;
+        }
+
+        .save-btn {
+            background: var(--gold);
+            color: #0f172a;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            margin-top: 20px;
+            width: 100%;
+        }
+
+        .save-btn:hover {
+            background: #f59e0b;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <img src="icons/icon128.png" alt="Zulfi Logo" class="logo">
+        <h1>Settings</h1>
+    </header>
+
+    <div class="option-section">
+        <label for="urdu-font">Urdu Font Preference</label>
+        <select id="urdu-font">
+            <option value="'Jameel Noori Nastaleeq', sans-serif">Jameel Noori Nastaleeq</option>
+            <option value="'Arabic Transparent', sans-serif">Arabic Transparent</option>
+            <option value="system-ui, sans-serif">System Default</option>
+        </select>
+    </div>
+
+    <div class="option-section">
+        <label for="theme">Theme</label>
+        <select id="theme">
+            <option value="dark">Dark Luxury (Default)</option>
+            <option value="light">Light Mode</option>
+        </select>
+    </div>
+
+    <button id="save" class="save-btn">Save Settings</button>
+
+    <script src="options.js"></script>
+</body>
+
+</html>

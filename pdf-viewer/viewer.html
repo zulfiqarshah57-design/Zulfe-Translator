@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Zulfi PDF Translator</title>
+    <link rel="stylesheet" href="../popup.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.min.js"></script>
+    <style>
+        body {
+            width: 100vw;
+            height: 100vh;
+            background: #1e293b;
+            overflow: auto;
+        }
+
+        #viewer-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .pdf-page {
+            background: white;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+            position: relative;
+        }
+
+        .text-layer {
+            position: absolute;
+            left: 0;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            overflow: hidden;
+            opacity: 1;
+            line-height: 1.0;
+        }
+
+        .text-layer>span {
+            color: transparent;
+            position: absolute;
+            white-space: pre;
+            cursor: text;
+            transform-origin: 0% 0%;
+        }
+
+        .translated-layer {
+            position: absolute;
+            left: 0;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            pointer-events: none;
+        }
+
+        .translated-layer>span {
+            position: absolute;
+            white-space: pre;
+            transform-origin: 0% 0%;
+            background: white;
+        }
+
+        #toolbar {
+            position: sticky;
+            top: 0;
+            background: #0f172a;
+            width: 100%;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            z-index: 1000;
+            border-bottom: 1px solid #fbbf24;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="toolbar">
+        <button class="lang-btn" data-lang="en">Original</button>
+        <button class="lang-btn" data-lang="ur">Urdu (اردو)</button>
+        <button class="lang-btn" data-lang="ar">Arabic (العربية)</button>
+    </div>
+    <div id="viewer-container"></div>
+    <script src="../translate.js"></script>
+    <script src="pdf-viewer.js"></script>
+</body>
+
+</html>

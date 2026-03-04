@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zulfi Translator</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="icons/icon128.png" alt="Zulfi Logo" class="logo">
+            <h1>Zulfi Translator</h1>
+        </header>
+
+        <div class="status-bar">
+            <span>Active Language:</span>
+            <span id="active-lang" class="lang-tag">English</span>
+        </div>
+
+        <div class="button-group">
+            <button class="lang-btn" data-lang="en">
+                <span class="btn-text">English</span>
+            </button>
+            <button class="lang-btn" data-lang="ur">
+                <span class="btn-text">Urdu (اردو)</span>
+            </button>
+            <button class="lang-btn" data-lang="ar">
+                <span class="btn-text">Arabic (العربية)</span>
+            </button>
+        </div>
+
+        <footer>
+            <p>One-click multi-language support</p>
+        </footer>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
